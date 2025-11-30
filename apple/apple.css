@@ -1,0 +1,284 @@
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+nav{
+    /* position: fixed; */
+    top:20px;
+    /* z-index: 12; */
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    
+    
+    margin:0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+    
+    font-size: 14px;
+    
+}
+
+ul a{
+    text-decoration: none;
+    color:rgba(0,0,0,1);
+    padding-left: 33px;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+}
+
+#p1{
+    font-size: 12px;
+    font-weight: 400;
+    top:34%;
+   
+
+}
+
+main img{
+    height: 88vh;
+    width:1280px;
+}
+
+
+
+main div{
+    position: relative;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+#gifts{
+    position: absolute;
+     top: 62%; 
+    z-index: 2;
+    font-size: 50px;
+    font-weight: 500;
+}
+#p2{
+    position: absolute;
+    top:75%;
+    z-index:2;
+    font-size:24px ;
+    font-weight: 300;
+}
+#shop{
+    position: absolute;
+    top:92%;
+    z-index: 2;
+    border-radius: 22px;
+    height: 34px;
+    width: 73px;
+    color:rgba(8, 104, 221, 0.99);
+    border-color:rgba(8, 104, 221, 0.99);
+    font-size: 16px;
+
+
+}
+#shop:hover{background-color:rgba(8, 104, 221, 0.99) ;
+color: white;}
+    
+
+
+
+
+
+
+section img{
+    width: 100vw;
+}
+
+
+#page_two section{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#page_two div{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    color:aliceblue;
+    top:0%;
+    z-index: 2;
+
+}
+#iphone{
+   
+
+    font-size: 49px;
+    font-weight: 500;
+}
+h3{
+     font-size: 32px;
+    font-weight: 300;
+    position: absolute;
+    top:44%;
+
+}
+#learn{
+    position: absolute;
+    color:aliceblue;
+    font-size:16px;
+    font-weight: 200;
+    border-radius: 16px;
+    background-color: rgba(52, 107, 234, 1);
+    height: 36px;
+    width: 110px;
+    top: 97%;
+    left:10%;
+   
+}
+#buy{
+       position: absolute;
+    color:rgb(41, 149, 243);
+    font-size:16px;
+    font-weight: 200;
+    border-radius: 22px;
+    background-color: rgba(52, 107, 234, 0);
+    height: 36px;
+    width: 80px;
+    top: 97%;
+    left:53%
+
+}
+
+#page_three section{
+     position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+#page_three_div{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    color:rgb(0, 0, 0);
+    top:0%;
+    z-index: 2;
+}
+
+#air{
+     font-size: 49px;
+    font-weight: 500;
+}
+#page_three_div pre{
+    position: relative;
+    top: -110px;
+
+    right:170px;
+}
+#learn_page3 {
+     position: relative;
+    color:aliceblue;
+    font-size:16px;
+    font-weight: 200;
+    border-radius: 21px;
+    background-color: rgba(52, 107, 234, 1);
+    height: 41px;
+    width: 120px;
+    top:44px;
+    left:-55px;
+
+}
+#buy_page3{
+       position: absolute;
+    color:rgb(41, 149, 243);
+    font-size:16px;
+    font-weight: 200;
+    border-radius: 22px;
+    background-color: rgba(52, 107, 234, 0);
+    height: 41px;
+    width: 80px;
+    top:216px;
+    left:131px;
+}
+
+
+/* page. 4 */
+
+
+#page_four{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    position: relative;
+}
+
+
+#iphone_sec2 img{
+    height: 51vh;
+    width:47vw;
+    
+}
+#airpod_sec2 img{
+    height: 51vh;
+    width:47vw;
+}
+
+#last_te{
+    position: relative;
+    font-size: 38px;
+    top:8%;
+    left:38%;
+    font-weight: 500;
+    z-index: 2;
+}
+h4{
+    position: relative;
+    z-index: 2;
+    top:-28px;
+    left:41%;
+    font-size: 18px;
+    font-weight: 320;
+}
+#learn_sec2{
+    position: relative;
+    color:aliceblue;
+    font-size:14px;
+    font-weight: 200;
+    border-radius: 21px;
+    background-color: rgba(52, 107, 234, 1);
+    height: 36px;
+    width: 98px;
+    top:-29px;
+    left:244px;
+}
+#buy_sec2{
+     position: relative;
+    color:rgb(41, 149, 243);
+    font-size:16px;
+    font-weight: 200;
+    border-radius: 22px;
+    background-color: rgba(52, 107, 234, 0);
+    height: 36px;
+    width: 66px;
+    top:-27px;
+    left:252px;
+}
+
+footer pre{
+    text-align: center;
+    font-size: 10px;
+    font-weight: 320;
+}
+#lasting{
+    display:flex ;
+    justify-content: space-around;
+    text-align: center;
+}
+
+
+
